@@ -35,6 +35,12 @@ article .divider {
   margin-block: 12px;
 }
 
+.blog-post > p,
+.blog-post > ol,
+.blog-post > ul {
+  font-size: 15px;
+}
+
 .blog-year {
   margin-bottom: 28px;
 }
