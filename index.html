@@ -1,0 +1,22 @@
+---
+layout: blog
+title: Blog
+---
+{% assign posts = site.blog | sort: 'date' | reverse %}
+{% assign years = posts | group_by_exp: 'post', "post.date | date: '%Y'" %}
+<h1 class="blog-visually-hidden">Blog</h1>
+{% for year in years %}
+  <section class="blog-year">
+    <h2>{{ year.name }}</h2>
+    <ul class="blog-post-list">
+      {% for post in year.items %}
+        <li>
+          <a href="{{ post.url | relative_url }}">
+            <span>{{ post.title | escape }}</span>
+            <time datetime="{{ post.date | date: '%Y-%m-%d' }}" lang="en">{{ post.date | date: '%b %d' }}</time>
+          </a>
+        </li>
+      {% endfor %}
+    </ul>
+  </section>
+{% endfor %}

@@ -1,0 +1,29 @@
+{% assign posts = site.blog | sort: 'date' | reverse %}
+{% for post in posts %}
+  {% if post.url == page.url %}
+    {% unless forloop.last %}
+      {% assign older_index = forloop.index0 | plus: 1 %}
+      {% assign older_post = posts[older_index] %}
+    {% endunless %}
+    {% unless forloop.first %}
+      {% assign newer_index = forloop.index0 | minus: 1 %}
+      {% assign newer_post = posts[newer_index] %}
+    {% endunless %}
+    {% break %}
+  {% endif %}
+{% endfor %}
+<nav class="blog-post-nav" aria-label="文章導覽">
+  {% if older_post %}
+    <a href="{{ older_post.url | relative_url }}" rel="prev" aria-label="上一篇 {{ older_post.title | escape }}">&lt;&lt;</a>
+  {% else %}
+    <span aria-hidden="true">&lt;&lt;</span>
+  {% endif %}
+  <span aria-hidden="true">·</span>
+  <a href="{{ '/' | relative_url }}" lang="en">Index</a>
+  <span aria-hidden="true">·</span>
+  {% if newer_post %}
+    <a href="{{ newer_post.url | relative_url }}" rel="next" aria-label="下一篇 {{ newer_post.title | escape }}">&gt;&gt;</a>
+  {% else %}
+    <span aria-hidden="true">&gt;&gt;</span>
+  {% endif %}
+</nav>

@@ -1,0 +1,6 @@
+url: https://blog.yeekuo.tw
+
+collections:
+  blog:
+    output: true
+    permalink: /:name/
