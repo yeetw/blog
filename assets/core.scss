@@ -1,0 +1,115 @@
+---
+---
+
+@import 'main';
+@import 'syntax';
+
+body,
+code,
+pre,
+.code,
+.footnotes {
+  font-family: 'Huninn', sans-serif;
+}
+
+.logo {
+  margin-bottom: 0;
+}
+
+.logo a .logo-avatar {
+  object-fit: cover;
+  object-position: center 68%;
+}
+
+article h1.title {
+  font-size: 20px;
+}
+
+article .blog-title {
+  color: #797043;
+  font-weight: 500;
+  margin-block: 0.25em;
+}
+
+article .divider {
+  margin-block: 12px;
+}
+
+.blog-year {
+  margin-bottom: 28px;
+}
+
+.blog-post-list a {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 6px;
+  border: 0;
+  overflow-wrap: anywhere;
+}
+
+.blog-post-list a:hover,
+.blog-post-list a:focus-visible,
+.page-navigation a:hover,
+.page-navigation a:focus-visible,
+.blog-footer-actions a:hover,
+.blog-footer-actions a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.blog-post-list time {
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.article-cover {
+  max-width: 480px;
+  margin: 0 auto 24px;
+  text-align: center;
+}
+
+.article-cover img {
+  display: block;
+  height: auto;
+  margin-inline: auto;
+}
+
+.article-cover figcaption {
+  margin-top: 6px;
+  color: #555;
+  font-size: 0.875em;
+}
+
+.page-navigation,
+.footer {
+  margin-top: 20px;
+}
+
+.blog-footer-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.blog-footer-actions a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+@media (max-width: 480px) {
+  article {
+    padding-inline: 10px;
+  }
+
+  article ol {
+    padding-left: 24px;
+  }
+}

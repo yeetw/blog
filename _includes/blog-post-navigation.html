@@ -12,7 +12,7 @@
     {% break %}
   {% endif %}
 {% endfor %}
-<nav class="blog-post-nav" aria-label="文章導覽">
+<nav class="page-navigation code" aria-label="文章導覽">
   {% if older_post %}
     <a href="{{ older_post.url | relative_url }}" rel="prev" aria-label="上一篇 {{ older_post.title | escape }}">&lt;&lt;</a>
   {% else %}

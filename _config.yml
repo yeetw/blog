@@ -1,4 +1,12 @@
 url: https://blog.yeekuo.tw
+baseurl: ""
+repository: yeetw/blog
+title: Blog
+author_name: yee
+
+remote_theme: heiswayi/the-plain
+plugins:
+  - jekyll-remote-theme
 
 collections:
   blog:

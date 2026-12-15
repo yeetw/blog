@@ -1,38 +1,16 @@
+---
+layout: compress
+---
 <!doctype html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ page.title | escape }}{% if page.collection == "blog" %}｜Blog{% endif %}</title>
-  {% if page.description %}
-    <meta name="description" content="{{ page.description | escape }}">
-  {% endif %}
-  <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="stylesheet" href="{{ '/assets/blog.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  {% include head.html %}
 </head>
 <body>
-  <a class="blog-avatar" href="{{ '/' | relative_url }}" aria-label="Blog 首頁">
-    <img src="{{ '/assets/images/blog-avatar.jpg' | relative_url }}" width="90" height="90" alt="">
-  </a>
-  <main class="blog-main">
+  {% include header.html %}
+  <main id="content">
     {{ content }}
   </main>
-  <footer class="blog-footer">
-    <div class="blog-footer-actions">
-      <a class="blog-footer-link blog-footer-mail" href="mailto:yee@yeekuo.tw" aria-label="寄信給 yee@yeekuo.tw">
-        <svg width="24" height="20" viewBox="0 0 24 20" fill="currentColor" aria-hidden="true" focusable="false">
-          <path d="M3 1h18a3 3 0 0 1 3 3v1l-10.9 7.3a2 2 0 0 1-2.2 0L0 5V4a3 3 0 0 1 3-3Z"/>
-          <path d="m0 7.5 9.8 6.6a4 4 0 0 0 4.4 0L24 7.5V16a3 3 0 0 1-3 3H3a3 3 0 0 1-3-3Z"/>
-        </svg>
-      </a>
-      <a class="blog-footer-link blog-footer-support" href="https://buymeacoffee.com/yeetw" lang="en">
-        <span aria-hidden="true">♥</span> Support Me
-      </a>
-    </div>
-    {% if page.collection == "blog" %}
-      {% include blog-post-navigation.html %}
-    {% endif %}
-    <p class="blog-copyright">© {{ site.time | date: '%Y' }} yee</p>
-  </footer>
+  {% include footer.html %}
 </body>
 </html>
