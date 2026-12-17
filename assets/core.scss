@@ -106,9 +106,9 @@ article .divider {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: 5px;
   min-width: 44px;
   min-height: 44px;
+  text-decoration-skip-ink: none;
 }
 
 @media (max-width: 480px) {
