@@ -2,7 +2,7 @@
 layout: blog-post
 permalink: /ipass-money/
 redirect_from: /ipassmoney/
-title: 搭捷運公車改用 iPASS MONEY
+title: 搭捷運公車 YouBike 改用 iPASS MONEY
 date: "2026-12-19"
 description: 用 iPASS MONEY 乘車碼搭捷運、公車和機捷半年多，分享感應速度、iPhone 捷徑、常客優惠和自動加值的使用心得。
 ---
