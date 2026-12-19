@@ -9,8 +9,9 @@ BLOG_ORIGIN = "https://blog.yeekuo.tw"
 [[d1_databases]]
 binding = "DB"
 database_name = "yee-blog-comments"
-# Replace with the id returned by wrangler d1 create before remote deployment.
-database_id = "00000000-0000-0000-0000-000000000000"
+database_id = "71f9c4bf-7e04-4bc5-9b94-23c6edc53feb"
+# Preserve the existing local preview database.
+preview_database_id = "00000000-0000-0000-0000-000000000000"
 
 [[ratelimits]]
 name = "LIMITER"

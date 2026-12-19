@@ -4,8 +4,7 @@ repository: yeetw/blog
 title: Blog
 author_name: yee
 
-# Set to the deployed Worker URL after creating the D1 database.
-comments_api: ""
+comments_api: "https://yee-blog-comments.yeekuotw.workers.dev"
 exclude:
   - Gemfile
   - Gemfile.lock

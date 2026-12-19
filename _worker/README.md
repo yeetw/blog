@@ -37,10 +37,11 @@ bundle exec jekyll serve --host "$IP" --port 4001 --config "_config.yml,$CONFIG"
 
 打開 `http://區網IP:4001/ipass-money/#comments` 留言，到 `http://區網IP:8787/admin` 管理或刪除留言。預覽留言保存在本機 `.wrangler`。在 `_worker` 執行 `npm test` 會使用獨立的暫存資料庫。
 
-## 正式上線
+## 更新正式站
 
-1. 從 `_worker` 執行 `npm ci`、`npx wrangler login` 及 `npx wrangler whoami` 確認帳號。
-2. 執行 `npx wrangler d1 create yee-blog-comments`。把傳回的資料庫 ID 填入 `wrangler.toml` 既有的 `DB` 設定，取代預留的全零 ID。確認 `BLOG_ORIGIN` 是正式部落格的 HTTPS 來源，結尾不含斜線。
-3. 執行 `npx wrangler d1 migrations apply DB --remote` 和 `npm run deploy`。尚未設定管理密碼時，服務會拒收留言。
-4. 在密碼管理器產生並保存獨立的至少 32 字元英數隨機密碼。執行 `npx wrangler secret put ADMIN_TOKEN` 後在提示中輸入。不要將密碼寫入網站、Git、網址或前端 JavaScript。
-5. 確認 Worker 的 `/admin` 能登入。將根目錄 `_config.yml` 中的 `comments_api` 改為 Worker 的 HTTPS 網址，再發布 Jekyll。此值空白時不顯示留言區。預覽留言不會移到正式站。
+正式站已綁定 `yee-blog-comments` 資料庫。GitHub Pages 發布 Jekyll 網站，Worker 要另外部署。本機預覽使用獨立的資料庫，預覽留言不會上傳。
+
+1. 在 `_worker` 執行 `npm ci`、`npm test` 及 `npx wrangler whoami`。若尚未登入，執行 `npx wrangler login --use-keyring --scopes account:read user:read workers_scripts:write d1:write`。
+2. 如果有新的資料表變更，先檢查 SQL，再執行 `npx wrangler d1 migrations apply DB --remote`。用 `npm run deploy` 更新 Worker。
+3. 如需更換管理密碼，產生並保存至少 32 字元的獨立隨機密碼，執行 `npx wrangler secret put ADMIN_TOKEN` 後在提示中輸入。不要將密碼寫入網站、Git、網址或前端 JavaScript。
+4. 確認 Worker 的 `/admin` 能登入，並檢查文章底部留言區。根目錄 `_config.yml` 的 `comments_api` 指向正式 Worker，設為空字串並重新發布即可隱藏全站的留言區。
