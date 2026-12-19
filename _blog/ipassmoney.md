@@ -3,8 +3,8 @@ layout: blog-post
 permalink: /ipass-money/
 redirect_from: /ipassmoney/
 title: |-
-  搭捷運公車 YouBike 改用
-  iPASS MONEY
+  搭捷運公車騎 Youbike
+  都只需要手機
 date: "2026-12-19"
 description: 用 iPASS MONEY 乘車碼搭捷運、公車和機捷半年多，分享感應速度、iPhone 捷徑、常客優惠和自動加值的使用心得。
 ---
@@ -13,11 +13,11 @@ description: 用 iPASS MONEY 乘車碼搭捷運、公車和機捷半年多，分
 
 ![iPASS MONEY 乘車碼畫面]({{ '/assets/images/ipassmoney-1.jpg' | relative_url }}?v=ead0e5ed56)
 
-使用半年以上覺得非常方便，北捷的感應速度非常快，幾乎跟卡片一樣快，但不能太早開好條碼，如果在手扶梯上就開好通常會掃描失敗；公車的感應速度稍慢，但通常都可以順利使用，偶爾會需要掃描兩次才成功；機捷只有一台閘門機器可以掃乘車碼，而且是出入都可以走的比較寬的那一個閘門，所以搭機捷趕時間的話滿不方便；YouBike 也可以在 YouBike APP 裡面綁好信用卡，用手機掃腳踏車上的 QR Code 騎乘，還車時只需停妥就可以離開了，台北市前 30 分鐘免費，如果超過 30 分鐘或是騎車電輔車的話會從 APP 內綁定的信用卡扣款。
+使用 iPASS MONEY 乘車碼搭捷運覺得非常方便，北捷的感應速度非常快，幾乎跟卡片一樣快，但不能太早開好條碼，如果在手扶梯上就開好通常會掃描失敗；公車的感應速度稍慢，但通常都可以順利使用，偶爾會需要掃描兩次才成功；機捷只有一台閘門機器可以掃乘車碼，而且是出入都可以走的比較寬的那一個閘門，所以搭機捷趕時間的話滿不方便；YouBike 不是用 iPASS MONEY，但同樣可以只靠手機，在 YouBike APP 裡面綁好信用卡，用手機掃腳踏車上的 QR Code 騎乘，還車時只需停妥就可以離開了，台北市前 30 分鐘免費，如果超過 30 分鐘或是騎車電輔車的話會從 APP 內綁定的信用卡扣款。
 
 ![YouBike 掃碼借車]({{ '/assets/images/ipassmoney-5.jpg' | relative_url }})
 
-用手機開啟乘車碼的方式是用捷徑放在控制中心裡，這樣鎖定或是使用手機的時候從右上角往下滑就可以開啟乘車碼，不用解鎖再點進去 APP。
+用手機開啟乘車碼的方式是用捷徑放在控制中心裡，我在 PTT 找了有人做很多支付的捷徑，把 iPASS MONEY 乘車碼放在裡面，這樣鎖定或是使用手機的時候從右上角往下滑就可以開啟乘車碼，不用解鎖再點進去 APP。
 
 ![iPhone 控制中心裡的「很多支付」捷徑]({{ '/assets/images/ipassmoney-2.jpg' | relative_url }})
 
