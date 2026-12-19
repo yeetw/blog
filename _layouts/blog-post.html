@@ -20,4 +20,7 @@ layout: blog
   <div class="divider"></div>
   {{ content }}
 </article>
+{% if site.comments_api and site.comments_api != "" and page.comments != false %}
+  {% include comments.html %}
+{% endif %}
 {% include blog-post-navigation.html %}

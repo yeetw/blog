@@ -1,0 +1,20 @@
+<section id="comments" class="comments" aria-labelledby="comments-title"
+         data-api="{{ site.comments_api | escape }}" data-post="{{ page.url | escape }}">
+  <h2 id="comments-title">留言</h2>
+  <form id="comment-form" hidden>
+    <input type="text" name="nickname" maxlength="40" autocomplete="nickname"
+           placeholder="暱稱或 @社群帳號（選填）" aria-label="暱稱或社群帳號（選填）">
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+    <textarea name="message" maxlength="1000" rows="4" required
+              placeholder="想說些什麼呢？" aria-label="留言內容"></textarea>
+    <div class="comment-actions">
+      <span class="comment-hint">不填暱稱會顯示「匿名」</span>
+      <button type="submit">送出留言</button>
+    </div>
+    <p role="status" class="comment-status"></p>
+  </form>
+  <noscript>請開啟 JavaScript 以查看和發表留言。</noscript>
+  <div id="comment-list"></div>
+  <button type="button" id="comment-more" hidden>載入更多留言</button>
+</section>
+<script defer src="{{ '/assets/comments.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>

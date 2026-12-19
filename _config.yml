@@ -4,6 +4,14 @@ repository: yeetw/blog
 title: Blog
 author_name: yee
 
+# Set to the deployed Worker URL after creating the D1 database.
+comments_api: ""
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - "_blog/未命名"
+  - "_worker"
+
 remote_theme: heiswayi/the-plain
 plugins:
   - jekyll-remote-theme

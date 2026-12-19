@@ -117,11 +117,101 @@ article .divider {
 }
 
 @media (max-width: 480px) {
-  article {
+  article,
+  .comments {
     padding-inline: 10px;
   }
 
   article ol {
     padding-left: 24px;
+  }
+}
+
+.comments {
+  max-width: 500px;
+  margin: 44px auto 32px;
+  scroll-margin-top: 24px;
+  overflow-wrap: anywhere;
+
+  h2 {
+    margin: 0 0 20px;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 500;
+  }
+
+  input:not([hidden]), textarea {
+    display: block;
+    width: 100%;
+    padding: 13px 15px;
+    margin: 0 0 12px;
+    border: 0;
+    border-radius: 12px;
+    background: #f0f0f0;
+    color: inherit;
+    font: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+    appearance: none;
+    &::placeholder { color: #68707c; opacity: 1; }
+  }
+
+  textarea { min-height: 120px; resize: vertical; }
+
+  :focus-visible { outline: 2px solid #797043; outline-offset: 2px; }
+
+  button {
+    font: inherit;
+    cursor: pointer;
+    min-height: 42px;
+    padding: 8px 18px;
+    border-radius: 22px;
+    border: 0;
+    background: #3b3b3b;
+    color: white;
+    flex-shrink: 0;
+    &:hover { background: #171717; }
+    &:disabled { cursor: wait; opacity: 0.6; }
+  }
+
+  .comment-actions, .comment-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .comment-hint, time {
+    font-size: 13px;
+    color: #666;
+  }
+
+  .comment-status { text-align: right; margin: 10px 0 0; }
+  .comment-status:empty { display: none; }
+  .comment-entry, .comment-reply {
+    margin-top: 22px;
+    font-size: 16px;
+    line-height: 1.75;
+    p { margin: 6px 0 0; white-space: pre-wrap; }
+    strong { font-weight: 500; color: #665e37; }
+    time { flex-shrink: 0; }
+  }
+  .comment-entry {
+    border-top: 1px solid #e7e7e7;
+    padding-top: 20px;
+  }
+  .comment-reply {
+    border-left: 2px solid #ddd;
+    padding-left: 16px;
+    margin: 16px 0 0 12px;
+    small { margin-left: 8px; font-size: 12px; }
+  }
+  #comment-more:not([hidden]) {
+    display: block;
+    margin: 16px auto 0;
+    color: inherit;
+    background: transparent;
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 }

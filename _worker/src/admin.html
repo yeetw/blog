@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="zh-Hant">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>留言管理｜yee</title>
+<style>
+  * { box-sizing:border-box }
+  body { max-width:600px; padding:24px 20px; margin:auto; color:#333; font:16px/1.6 system-ui,sans-serif }
+  h1 { font-size:22px; font-weight:600 }
+  input,button { font:inherit; color:inherit; padding:9px 14px; border:0; background:#f0f0f0; border-radius:10px }
+  button { cursor:pointer; font-size:14px; margin:4px 6px 4px 0 }
+  button:disabled { opacity:.5 }
+  button.primary { background:#363636; color:white }
+  button.danger { color:#ab3523; background:transparent }
+  input { width:100%; margin:8px 0; display:block }
+  article { border-top:1px solid #ddd; margin-top:18px; padding:20px 0 4px; overflow-wrap:anywhere }
+  article p { white-space:pre-wrap; margin:8px 0 14px }
+  small,#status { color:#655e3c }
+  #status:empty { display:none }
+  #logout { float:right; background:none }
+  [hidden] { display:none!important }
+</style>
+<button id="logout" hidden>登出</button>
+<h1>留言管理</h1>
+<form id="login">
+  <label>管理密碼<input required type="password" autocomplete="current-password"></label>
+  <button class="primary">登入</button>
+</form>
+<p id="status" role="status"></p>
+<main hidden>
+  <button id="refresh">重新整理</button>
+  <div id="list"></div>
+  <button id="more" hidden>載入更多留言</button>
+</main>
+<script>
+  const $ = selector => document.querySelector(selector);
+  let token, cursor, busy = false;
+  const status = $('#status');
+  const list = $('#list');
+
+  async function api(path, body) {
+    const headers = { Authorization: 'Bearer ' + token };
+    const options = { headers };
+    if (body) {
+      options.method = 'POST';
+      options.body = JSON.stringify(body);
+      headers['Content-Type'] = 'application/json';
+    }
+    const response = await fetch('/admin/' + path, options);
+    const data = await response.json();
+    if (!response.ok) throw new Error(data.error);
+    return data;
+  }
+
+  function node(tag, text) {
+    const el = document.createElement(tag);
+    el.textContent = text;
+    return el;
+  }
+
+  function card(comment) {
+    const item = document.createElement('article');
+    const time = new Date(comment.created).toLocaleString('zh-TW', { timeZone: 'Asia/Taipei' });
+    item.append(node('small', comment.post + ' · ' + time), node('div', comment.nickname || '匿名'),
+      node('p', comment.message));
+    if (!comment.approved) item.prepend(node('small', '僅管理員可見 · '));
+    if (comment.reply) item.append(node('p', 'yee 回覆｜' + comment.reply));
+    const button = node('button', '刪除留言');
+    button.className = 'danger';
+    button.onclick = async () => {
+      if (busy || !confirm('確定刪除這則留言嗎？刪除後無法復原。')) return;
+      busy = button.disabled = true;
+      try {
+        await api('comments/' + comment.id, { action: 'delete' });
+        item.remove();
+        emptyState();
+        status.textContent = '留言已刪除。';
+      } catch (error) {
+        status.textContent = error.message;
+      } finally {
+        busy = button.disabled = false;
+      }
+    };
+    item.append(button);
+    return item;
+  }
+
+  function emptyState() {
+    if (!list.childElementCount && !cursor) list.append(node('p', '目前沒有留言。'));
+  }
+
+  async function load(append = false) {
+    if (busy) return;
+    busy = true;
+    status.textContent = '讀取中…';
+    try {
+      const page = await api('comments' + (append ? '?before=' + cursor : ''));
+      $('#login').hidden = true;
+      $('main').hidden = $('#logout').hidden = false;
+      status.textContent = '';
+      if (!append) list.replaceChildren();
+      cursor = page.next;
+      $('#more').hidden = !cursor;
+      list.append(...page.comments.map(card));
+      emptyState();
+    } catch (error) {
+      status.textContent = error.message;
+    } finally {
+      busy = false;
+    }
+  }
+
+  $('#login').onsubmit = event => {
+    event.preventDefault();
+    if (busy) return;
+    token = $('input').value.trim();
+    $('input').value = '';
+    load();
+  };
+  $('#logout').onclick = () => location.reload();
+  $('#refresh').onclick = () => load();
+  $('#more').onclick = () => load(true);
+</script>
+</html>

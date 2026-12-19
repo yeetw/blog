@@ -1,1 +1,5 @@
 _site/
+_worker/node_modules/
+_worker/.wrangler/
+_worker/.dev.vars*
+_worker/.env*
