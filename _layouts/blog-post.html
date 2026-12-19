@@ -3,11 +3,19 @@ layout: blog
 ---
 {% assign character_count = content | strip_html | normalize_whitespace | remove: ' ' | remove: '　' | replace: '&amp;', '&' | size %}
 {% assign reading_minutes = character_count | divided_by: 300.0 | ceil | at_least: 1 %}
+{% assign digits = character_count | split: '' %}
+{% capture formatted_count -%}
+  {%- for digit in digits -%}
+    {%- assign remainder = forloop.rindex | modulo: 3 -%}
+    {%- if remainder == 0 and forloop.first == false -%},{%- endif -%}
+    {{- digit -}}
+  {%- endfor -%}
+{%- endcapture %}
 <article class="blog-post">
   <header class="center">
     <h1 class="title">{{ page.title | escape }}</h1>
     <time class="code" datetime="{{ page.date | date: '%Y-%m-%d' }}" lang="en">{{ page.date | date: '%B %-d, %Y' }}</time>
-    <div class="reading-info">全文 {{ character_count }} 字 · 閱讀約 {{ reading_minutes }} 分鐘</div>
+    <div class="reading-info">全文 {{ formatted_count }} 字 · 閱讀約 {{ reading_minutes }} 分鐘</div>
   </header>
   <div class="divider"></div>
   {{ content }}
