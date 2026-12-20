@@ -47,6 +47,33 @@ article .divider {
   line-height: 1.9;
 }
 
+.race-results {
+  table-layout: auto;
+  margin-top: 1em;
+
+  th {
+    text-align: center;
+  }
+
+  td:nth-child(3) {
+    text-align: right;
+  }
+
+  th, td {
+    padding: 8px 4px;
+    border-bottom: 1px solid #eee;
+  }
+
+  th:not(:nth-child(2)), td:not(:nth-child(2)) {
+    width: 1%;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 400px) {
+    font-size: 13px;
+  }
+}
+
 .blog-year {
   margin-bottom: 28px;
 }
