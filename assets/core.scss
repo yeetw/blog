@@ -51,15 +51,8 @@ article .divider {
   table-layout: auto;
   margin-top: 1em;
 
-  th {
-    text-align: center;
-  }
-
-  td:nth-child(3) {
-    text-align: right;
-  }
-
   th, td {
+    text-align: center;
     padding: 8px 4px;
     border-bottom: 1px solid #eee;
   }
