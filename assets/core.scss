@@ -49,13 +49,21 @@ article .divider {
 
 .reading-totals {
   border-collapse: collapse;
+  table-layout: auto;
+  font-size: clamp(12px, 3.7vw, 14px);
 
   th, td {
     border: 1px solid #aaa;
   }
 
+  th {
+    padding: 8px 2px;
+    text-wrap: balance;
+  }
+
   td {
     padding: 5px 0;
+    white-space: nowrap;
   }
 }
 
