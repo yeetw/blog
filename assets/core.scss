@@ -47,6 +47,23 @@ article .divider {
   line-height: 1.9;
 }
 
+.reading-totals {
+  border-collapse: collapse;
+  border: 1px solid #ccc;
+
+  th {
+    border-bottom: 1px solid #ddd;
+  }
+
+  th + th {
+    border-left: 2px solid #fff;
+  }
+
+  td {
+    padding: 5px 0;
+  }
+}
+
 .race-results {
   table-layout: auto;
   margin-top: 1em;
