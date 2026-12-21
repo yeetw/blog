@@ -2,7 +2,7 @@
 layout: blog
 ---
 {% assign character_count = content | strip_html | normalize_whitespace | remove: ' ' | remove: '　' | replace: '&amp;', '&' | size %}
-{% assign reading_minutes = character_count | divided_by: 300.0 | ceil | at_least: 1 %}
+{% assign reading_minutes = character_count | divided_by: 350.0 | ceil | at_least: 1 %}
 {% assign digits = character_count | split: '' %}
 {% capture formatted_count -%}
   {%- for digit in digits -%}
