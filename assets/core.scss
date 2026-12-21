@@ -49,14 +49,9 @@ article .divider {
 
 .reading-totals {
   border-collapse: collapse;
-  border: 1px solid #ccc;
 
-  th {
-    border-bottom: 1px solid #ddd;
-  }
-
-  th + th {
-    border-left: 2px solid #fff;
+  th, td {
+    border: 1px solid #aaa;
   }
 
   td {
