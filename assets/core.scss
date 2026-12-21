@@ -61,6 +61,12 @@ article .divider {
     text-wrap: balance;
   }
 
+  @media (min-width: 768px) {
+    th:first-child {
+      width: 18%;
+    }
+  }
+
   td {
     padding: 5px 0;
     white-space: nowrap;
