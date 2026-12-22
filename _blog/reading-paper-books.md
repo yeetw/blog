@@ -14,12 +14,12 @@ description: 今年買了 59 本書，體感讀不到 20 本，家裡還有近�
 | 年份 | 閱讀本數 | 特別喜歡的書 | 特別喜歡・占比 |
 | :---: | :---: | :---: | :---: |
 | **總計** | [**642 本**](https://read.yeekuo.tw) | [**229 本**](https://read.yeekuo.tw/?q=star) | **36%** |
-| 2026 | [113 本](https://read.yeekuo.tw/?q=year%3A2026) | [68 本](https://read.yeekuo.tw/?q=year%3A2026%20star) | 60% |
-| 2025 | [100 本](https://read.yeekuo.tw/?q=year%3A2025) | [42 本](https://read.yeekuo.tw/?q=year%3A2025%20star) | 42% |
-| 2024 | [106 本](https://read.yeekuo.tw/?q=year%3A2024) | [25 本](https://read.yeekuo.tw/?q=year%3A2024%20star) | 24% |
-| 2023 | [57 本](https://read.yeekuo.tw/?q=year%3A2023) | [12 本](https://read.yeekuo.tw/?q=year%3A2023%20star) | 21% |
-| 2022 | [135 本](https://read.yeekuo.tw/?q=year%3A2022) | [58 本](https://read.yeekuo.tw/?q=year%3A2022%20star) | 43% |
-| 2021 | [131 本](https://read.yeekuo.tw/?q=year%3A2021) | [24 本](https://read.yeekuo.tw/?q=year%3A2021%20star) | 18% |
+| 2026 年 | [113 本](https://read.yeekuo.tw/?q=year%3A2026) | [68 本](https://read.yeekuo.tw/?q=year%3A2026%20star) | 60% |
+| 2025 年 | [100 本](https://read.yeekuo.tw/?q=year%3A2025) | [42 本](https://read.yeekuo.tw/?q=year%3A2025%20star) | 42% |
+| 2024 年 | [106 本](https://read.yeekuo.tw/?q=year%3A2024) | [25 本](https://read.yeekuo.tw/?q=year%3A2024%20star) | 24% |
+| 2023 年 | [57 本](https://read.yeekuo.tw/?q=year%3A2023) | [12 本](https://read.yeekuo.tw/?q=year%3A2023%20star) | 21% |
+| 2022 年 | [135 本](https://read.yeekuo.tw/?q=year%3A2022) | [58 本](https://read.yeekuo.tw/?q=year%3A2022%20star) | 43% |
+| 2021 年 | [131 本](https://read.yeekuo.tw/?q=year%3A2021) | [24 本](https://read.yeekuo.tw/?q=year%3A2021%20star) | 18% |
 {: .reading-totals }
 
 我覺得可以看一百多本書除了因為時間真的很多之外（這可能是主因 XD），首先是因為我看的書不是商業類或是工具類的，大多是文學類或是報導紀實，是可以流暢閱讀且快速消化的內容，看到有共鳴的句子會停下來認真看，絕大部分的書我都是咻咻咻地看過去，知道在講什麼但沒有太深刻的感受（或是我言詞的匱乏無法好好將感受化成語言），有試著練習要看慢一點多感受文字，但就像跑步一樣，其實跑得慢不一定最輕鬆省力，會依照每本書的吸收程度微調閱讀速度；其次是我看書的時候心裡不會唸出來，所見即所得（？），閱讀當下腦中會浮現畫面，閱讀速度這幾年有越來越快，這件事是可以練習的，不過也不一定要看很快，人生中還有很多其他快樂的事情可以做，能從閱讀中感受到心靈的平靜才是最重要的。
