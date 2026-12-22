@@ -24,7 +24,7 @@
 2. 去了傳說中的立山黑部，看到了夏天前最後的雪牆，交通真的超級複雜超級需要做功課，在旅途中找到椅子坐下來放空的時刻很寧靜，感謝貓貓和 JoJo 事前做很多準備和旅途中的 carry。
 3. 造訪加賀山代温泉，人生第一次和朋友一起泡湯，山代温泉的 [古總湯](https://maps.app.goo.gl/87cA5RvTx56GVZqc6) 和 [總湯](https://maps.app.goo.gl/7cm5tXXqn1LypC9G6) 都非常棒，池子不大但很多池，水的温度很燙，最印象深刻的是和貓貓一起泡完之後互請温泉蛋和牛奶，放鬆身體坐著慢慢吃東西的時光很療癒。
 
-## [今年讀了 112 本書](https://read.yeekuo.tw)，最喜歡的十本書：
+## [今年讀了 113 本書](https://read.yeekuo.tw)，最喜歡的十本書：
 
 1. [劉揚銘《思考人生大哉問的早上醒來就要去買菜：尾道散漫日記》](https://www.books.com.tw/products/0011043108?sloc=main)
 2. [吉田修一《惡人》](https://www.books.com.tw/products/0010845092?sloc=main)
