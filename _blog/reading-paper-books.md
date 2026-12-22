@@ -14,7 +14,7 @@ description: 今年買了 59 本書，體感讀不到 20 本，家裡還有近�
 | 年份 | 閱讀本數 | 特別喜歡的書 | 特別喜歡・占比 |
 | :---: | :---: | :---: | :---: |
 | **總計** | [**642 本**](https://read.yeekuo.tw) | [**229 本**](https://read.yeekuo.tw/?q=star) | **36%** |
-| 2026 | [113 本](https://read.yeekuo.tw/?q=year%3A2026) | [67 本](https://read.yeekuo.tw/?q=year%3A2026%20star) | 60% |
+| 2026 | [113 本](https://read.yeekuo.tw/?q=year%3A2026) | [68 本](https://read.yeekuo.tw/?q=year%3A2026%20star) | 60% |
 | 2025 | [100 本](https://read.yeekuo.tw/?q=year%3A2025) | [42 本](https://read.yeekuo.tw/?q=year%3A2025%20star) | 42% |
 | 2024 | [106 本](https://read.yeekuo.tw/?q=year%3A2024) | [25 本](https://read.yeekuo.tw/?q=year%3A2024%20star) | 24% |
 | 2023 | [57 本](https://read.yeekuo.tw/?q=year%3A2023) | [12 本](https://read.yeekuo.tw/?q=year%3A2023%20star) | 21% |
