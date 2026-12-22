@@ -9,7 +9,7 @@ date: "2026-12-19"
 description: 用 iPASS MONEY 乘車碼搭捷運、公車和機捷半年多，分享感應速度、iPhone 捷徑、常客優惠和自動加值的使用心得。
 ---
 
-今年四月因為朋友的推薦開始用 **iPASS MONEY 乘車碼**，可以用 QR Code 搭乘雙北的捷運、公車和機場捷運，出門不用帶實體卡片非常方便，因為我有紀錄每一筆消費的記帳習慣，所以今年出的信用卡搭乘捷運不太適合我，iPASS MONEY 乘車碼算是解決了 iOS 不能用 iPhone. Apple Watch 搭捷運和頻繁需要記帳的痛點；可能會因為不同外出情境忘記帶卡片，但很難忘記帶手機，就算忘記也會再回家拿（？）
+今年四月因為朋友的推薦開始用 **iPASS MONEY 乘車碼**，可以用 QR Code 搭乘雙北的捷運、公車和機場捷運，出門不用帶實體卡片非常方便，因為我有紀錄每一筆消費的記帳習慣，所以今年出的信用卡搭乘捷運不太適合我，iPASS MONEY 乘車碼算是解決了 iOS 不能用 iPhone. Apple Watch 搭捷運和頻繁需要記帳的痛點；可能會因為不同外出情境忘記帶卡片，但很難忘記帶手機，就算忘記也會再回家拿（？）。
 
 ![iPASS MONEY 乘車碼畫面]({{ '/assets/images/ipassmoney-1.jpg' | relative_url }}?v=ead0e5ed56)
 
@@ -19,8 +19,9 @@ description: 用 iPASS MONEY 乘車碼搭捷運、公車和機捷半年多，分
 
 用手機開啟乘車碼的方式是用捷徑放在控制中心裡，我在 PTT 找了有人做很多支付的捷徑，把 iPASS MONEY 乘車碼放在裡面，這樣鎖定或是使用手機的時候從右上角往下滑就可以開啟乘車碼，不用解鎖再點進去 APP。
 
+iPhone 控制中心右下角的**很多支付**
 ![iPhone 控制中心裡的「很多支付」捷徑]({{ '/assets/images/ipassmoney-2.jpg' | relative_url }})
-
+捷徑點開裡面有 **iPass 乘車碼**
 ![捷徑的支付方式選單中有「iPass 乘車碼」選項]({{ '/assets/images/ipassmoney-3.jpg' | relative_url }})
 
 跟實體卡片一樣會有常客優惠，APP 內查詢搭乘紀錄跟常客回饋金額很方便，交通網對 iPASS MONEY 乘車碼的支援度目前對我而言是 100%，可以用手機解決交通上的一個不方便非常讚。
