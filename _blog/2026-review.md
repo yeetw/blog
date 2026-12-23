@@ -60,7 +60,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 
 2026/03/01 完成第一場半馬，跑步不到半年，去年 10/14 就衝動報名今年三月台南的古都馬，主因是適逢二十週年有初半馬紀念獎盃，在半馬前最多跑到 15 公里就去跑了，在半馬開跑前有遇到修女和米母覺得很安心，有朋友一起報名路跑很讚，最後我在關門 51 秒前奔向終點完賽，跑太慢真的是很緊張呀，至今仍然是跟關門時間的奮戰，半馬三個半小時完賽對我來說需要用生命跑才有可能達成，希望明年一月渣打馬半馬可以完賽，跑完渣打馬就可以去南部耍廢九天，非常期待！
 
-生活上則是成為每天都會用 ChatGPT 的 AI 人類，續約了十年網域 yeekuo.tw，用 Codex 做了九個網站，[Read 閱讀](https://read.yeekuo.tw)、[Run 跑步紀錄](https://run.yeekuo.tw)、[Drama 追劇](https://drama.yeekuo.tw)、Fridge 冰箱庫存、[Marathon 參加的路跑](https://marathon.yeekuo.tw)、Period 生理期、[Pikmin 皮克敏](https://pikmin.yeekuo.tw)、[Blog](https://blog.yeekuo.tw)和 Health 檢查數值，能做出自己喜歡的工具讓喜歡的事變得更方便很讚，感謝 dm4 贊助每個月 20 美金的 ChatGPT Plus，甚至開了他的 ChatGPT 20x 給我用，讓我 token 自由，可以不用等五小時。
+生活上則是成為每天都會用 ChatGPT 的 AI 人類，續約了十年網域 yeekuo.tw，用 Codex 做了九個網站，[Read 閱讀](https://read.yeekuo.tw)、[Run 跑步紀錄](https://run.yeekuo.tw)、[Drama 追劇](https://drama.yeekuo.tw)、Fridge 冰箱庫存、[Marathon 參加的路跑](https://marathon.yeekuo.tw)、Period 生理期、[Pikmin 皮克敏](https://pikmin.yeekuo.tw)、[Blog](https://blog.yeekuo.tw)和 Health 檢查數值，能做出自己喜歡的工具讓喜歡的事變得更方便很讚，感謝 dm4 贊助每個月 20 美金的 ChatGPT Plus，甚至開了他的 ChatGPT Pro 200 共享給我用，讓我 token 自由，可以不用等五小時。
 
 社會連結上除了每週一次和 Dora 線上聊天，還多了幾個可以寫字的對象，我真的很喜歡寫信，有幾個超過十年的筆友，寫字的專注時光很平靜，收到回信也很快樂，P.S. 如果想收到手寫信的朋友請跟我說。
 
