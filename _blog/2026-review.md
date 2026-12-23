@@ -23,15 +23,15 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 
 ## 五月東京行最喜歡的三件事：
 
-1. 為了寶可夢燈光秀去吃的 [個室和食 東山 新宿本店](https://maps.app.goo.gl/nqpkhKg6pbPBeKFR9)，29 樓景超好，坐在要脫鞋子的榻榻米包廂，環境食物服務都很棒，超多汁玉子燒只要 ¥830，**P.S.** 非常感謝貓貓分享寶可夢燈光秀資訊！
+1. 為了寶可夢燈光秀去吃的 [個室和食 東山 新宿本店](https://maps.app.goo.gl/nqpkhKg6pbPBeKFR9)，29 樓景超好，坐在要脫鞋子的榻榻米包廂，環境食物服務都很棒，超多汁玉子燒只要 ¥830，P.S. 非常感謝貓貓分享寶可夢燈光秀資訊！
 2. 造訪吉祥寺的 [三鷹之森吉卜力美術館](https://maps.app.goo.gl/EqzqhSrSqEZcfeSP6)，第一次去吉祥寺，散步去美術館的路上很多樹很悠閒，美術館小巧精緻，明信片和紀念品很好買，頂樓的機器人現在是我的 line 大頭，結束之後去 [chai break](https://maps.app.goo.gl/DWRMU8HB4J8EkTu58) 午餐，食物很讚，重點是奶茶超級無敵好喝，愛奶茶的人必去！
-3. 跑東京皇居一圈，早上八點去 [ASICS 跑步驛站](https://maps.app.goo.gl/8NJvsRhZiP5kUFhn7) 寄物，沿途很多跑者，沿著皇居跑步滿有趣的，但風景沒有特別好，跑一圈大概一個小時，跑完去淺草吃 dm4 心心念念的文字燒，適逢Dora 說的三社祭，接著走去晴空塔，第一次去晴空塔覺得好好逛，在 [JUMP SHOP](https://maps.app.goo.gl/Wd7rRxmZHLb51E6K8) 買了全開坂本日常海報，晚上再去澀谷逛街，一日行程相當讚！
+3. 跑東京皇居一圈，早上八點去 [ASICS 跑步驛站](https://maps.app.goo.gl/8NJvsRhZiP5kUFhn7) 寄物，沿途很多跑者，沿著皇居跑步滿有趣的，但風景沒有特別好，跑一圈大概一個小時，跑完去淺草吃 dm4 心心念念的文字燒，適逢Dora 說的三社祭，接著走去晴空塔，第一次去晴空塔覺得好好逛，在 [JUMP SHOP](https://maps.app.goo.gl/Wd7rRxmZHLb51E6K8) 買了全開的坂本日常海報，晚上再去澀谷逛街，一日行程相當讚！
 
 ## 六月北陸行最喜歡的三件事：
 
 1. 落地小松機場的時候有小鬼、JoJo 和貓貓來接機，有朋友來接機的感覺好親切好日常感，接著去郵局寫明信片和吃壽司，下午去那谷寺和加賀傳統工藝村，雖然半夜兩點就起床搭早上六點的飛機有點累但第一天很快樂。
 2. 去了傳說中的立山黑部，看到了夏天前最後的雪牆，交通真的超級複雜超級需要做功課，在旅途中找到椅子坐下來放空的時刻很寧靜，感謝貓貓和 JoJo 事前做很多準備和旅途中的 carry。
-3. 造訪加賀山代温泉，人生第一次和朋友一起泡湯，山代温泉的 [古總湯](https://maps.app.goo.gl/87cA5RvTx56GVZqc6) 和 [總湯](https://maps.app.goo.gl/7cm5tXXqn1LypC9G6) 都非常棒，池子不大但很多池，水的温度很燙，最印象深刻的是和貓貓一起泡完之後互請温泉蛋和牛奶，放鬆身體坐著慢慢吃東西的時光很療癒。
+3. 造訪加賀山代温泉，生平第一次和朋友一起泡湯，山代温泉的 [古總湯](https://maps.app.goo.gl/87cA5RvTx56GVZqc6) 和 [總湯](https://maps.app.goo.gl/7cm5tXXqn1LypC9G6) 都非常棒，池子不大但很多池，水的温度很燙，最印象深刻的是和貓貓一起泡完之後互請温泉蛋和牛奶，放鬆身體坐著慢慢吃東西的時光很療癒。
 
 ## [今年讀了 113 本書](https://read.yeekuo.tw)，最喜歡的十本書：
 
@@ -40,7 +40,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 3. [梁貴子《矛盾》](https://www.books.com.tw/products/0011041082?sloc=main)
 4. [大白小蟹《海邊的暖爐》](https://www.books.com.tw/products/0011021274?sloc=main)
 5. [温若喬《日花閃爍》](https://www.books.com.tw/products/0011039851?sloc=main)
-6. [Nakao Eki Pacidal《她的右腦與粉紅色的大象》](https://moo.im/a/6flDGQ)
+6. [Nakao Eki Pacidal《她的右腦與粉紅色的大象》](https://moo.im/a/6flDGQ)（只有電子書）
 7. [金初瓏《活下來的我們》](https://www.books.com.tw/products/0011040622?sloc=main)
 8. [森澤明夫《星期三郵局》](https://www.books.com.tw/products/0011024869?sloc=main)
 9. [阿部曉子《卡芙涅》](https://www.books.com.tw/products/0011047990?sloc=main)
