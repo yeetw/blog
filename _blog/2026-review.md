@@ -40,7 +40,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 3. [梁貴子《矛盾》](https://www.books.com.tw/products/0011041082?sloc=main)
 4. [大白小蟹《海邊的暖爐》](https://www.books.com.tw/products/0011021274?sloc=main)
 5. [温若喬《日花閃爍》](https://www.books.com.tw/products/0011039851?sloc=main)
-6. [Nakao Eki Pacidal《她的右腦與粉紅色的大象》](https://readmoo.com/book/210213144000101)
+6. [Nakao Eki Pacidal《她的右腦與粉紅色的大象》](https://moo.im/a/6flDGQ)
 7. [金初瓏《活下來的我們》](https://www.books.com.tw/products/0011040622?sloc=main)
 8. [森澤明夫《星期三郵局》](https://www.books.com.tw/products/0011024869?sloc=main)
 9. [阿部曉子《卡芙涅》](https://www.books.com.tw/products/0011047990?sloc=main)
