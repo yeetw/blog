@@ -54,13 +54,13 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 
 1. **Fellow 熱水壺**，純黑色的非常美，可以控温到 0.5 度，加熱很快，保温很好，可以定時，早上起床可以喝到適口的温水非常幸福，倒水量剛好不會小到覺得慢也不會大到失控。
 2. **Dyson 吹風機**，型號是 Supersonic HD16，換掉了用了近五年的 GHD，覺得風很大温度剛好，輕巧好拿吹久手不酸，外型美而且玫瑰粉非常好看。
-3. **HOKA Bondi 9**，本來因為跑步買了四雙一樣的 On Cloudsurfer Max，非常喜歡緩震型的鞋款，HOKA Bondi 9 比 On Cloudsufer Max 鞋底體感更紮實一點，HOKA 穿起來腳掌的包覆感比較合腳，我覺得 On 的寬楦頭穿起來更舒適一些。本來覺得這輩子都不可能再找到跟 On Cloudsurfer Max一樣好穿的鞋子了，結果被戴資穎跑半馬的照片燒到 HOKA，雖然不確定小戴穿的是哪一雙，但試了幾雙全黑的 HOKA，最後在馬拉松世界的店員推薦下選了 Bondi 9，目前 Bondi 9 跑步走路都非常喜歡。
+3. **HOKA Bondi 9**，本來因為跑步買了四雙一樣的 On Cloudsurfer Max，非常喜歡緩震型的鞋款，HOKA Bondi 9 比 On Cloudsufer Max 鞋底體感更紮實一點，HOKA 穿起來腳掌的包覆感比較合腳，我覺得 On 的寬楦頭穿起來更舒適一些。本來覺得這輩子都不可能再找到跟 On Cloudsurfer Max 一樣好穿的鞋子了，結果被戴資穎跑半馬的照片燒到 HOKA，雖然不確定小戴穿的是哪一雙，但試了幾雙全黑的 HOKA，最後在馬拉松世界的店員推薦下選了 Bondi 9，目前 Bondi 9 跑步走路都非常喜歡。
 
 今年還多了一個消費是**抹茶**，一保堂抹茶可以寄台灣，買了抹茶碗、茶笙、抹茶刷，抹茶比我會買的茶葉貴非常多，自己做一杯的成本大概是 100 元台幣，比自己在家做的茶跟咖啡都貴上一些，但是小小一杯 200ml 的抹茶喝起來很快樂，且喝且珍惜。
 
 2026/03/01 完成第一場半馬，跑步不到半年，去年 10/14 就衝動報名今年三月台南的古都馬，主因是適逢二十週年有初半馬紀念獎盃，在半馬前最多跑到 15 公里就去跑了，在半馬開跑前有遇到修女和米母覺得很安心，有朋友一起報名路跑很讚，最後我在關門 51 秒前奔向終點完賽，跑太慢真的是很緊張呀，至今仍然是跟關門時間的奮戰，半馬三個半小時完賽對我來說需要用生命跑才有可能達成，希望明年一月渣打馬半馬可以完賽，跑完渣打馬就可以去南部耍廢九天，非常期待！
 
-生活上則是成為每天都會用 ChatGPT 的 AI 人類，續約了十年網域 yeekuo.tw，用 Codex 做了八個網站，[Read 閱讀](https://read.yeekuo.tw)、[Run 跑步紀錄](https://run.yeekuo.tw)、[Drama 追劇](https://drama.yeekuo.tw)、Fridge 冰箱庫存、[Marathon 參加的路跑](https://marathon.yeekuo.tw)、Period 生理期、[Pikmin 皮克敏](https://pikmin.yeekuo.tw)和 Health 檢查數值，能做出自己喜歡的工具讓喜歡的事變得更方便很讚，感謝 dm4 贊助每個月 20 美金的 ChatGPT Plus。
+生活上則是成為每天都會用 ChatGPT 的 AI 人類，續約了十年網域 yeekuo.tw，用 Codex 做了九個網站，[Read 閱讀](https://read.yeekuo.tw)、[Run 跑步紀錄](https://run.yeekuo.tw)、[Drama 追劇](https://drama.yeekuo.tw)、Fridge 冰箱庫存、[Marathon 參加的路跑](https://marathon.yeekuo.tw)、Period 生理期、[Pikmin 皮克敏](https://pikmin.yeekuo.tw)、[Blog](https://blog.yeekuo.tw)和 Health 檢查數值，能做出自己喜歡的工具讓喜歡的事變得更方便很讚，感謝 dm4 贊助每個月 20 美金的 ChatGPT Plus，甚至開了他的 ChatGPT 20x 給我用，讓我 token 自由，可以不用等五小時。
 
 社會連結上除了每週一次和 Dora 線上聊天，還多了幾個可以寫字的對象，我真的很喜歡寫信，有幾個超過十年的筆友，寫字的專注時光很平靜，收到回信也很快樂，P.S. 如果想收到手寫信的朋友請跟我說。
 
