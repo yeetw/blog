@@ -8,6 +8,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 {% include 2026review-cover.html %}
 
 今年好好活下來了。
+
 [讀了 113 本書](https://read.yeekuo.tw/?q=year%3A2026)，去了東京 8 天和日本北陸 6 天（石川縣和富山縣），[看了 25 部影視作品](https://drama.yeekuo.tw/?q=year%3A2026)，[跑了 1 場半馬](https://blog.yeekuo.tw/zero-to-half-marathon/)。
 
 參加了 2 場登記結婚，3 場婚禮。
@@ -15,16 +16,16 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 
 ## 今年最快樂的月份是八月的生日月和十二月的聖誕月。
 
-八月吃了 [頁小館](https://maps.app.goo.gl/jwoLvZqyaFxETcVZ9) 和 [Smith & Wollensky](https://maps.app.goo.gl/pWfgdx2UPRySXg678)、和家人朋友吃飯、逛文博會、用朋友送的 Line 禮物吃吃喝喝和自己看了兩場演出，透過 PTT Drama-Ticket 版買到的 Kodaline 告別演唱會和 Official髭男dism 小巨蛋演場會，感恩 Drama-Ticket 版，十年前和 dm4 因為在 Drama-Ticket 版賣 Hello Nico 2026/12/25 聖誕節演出票認識的，沒想到十年後還可以在票版買到想看的演出票券，票版不死！
+八月吃了[頁小館](https://maps.app.goo.gl/jwoLvZqyaFxETcVZ9)和 [Smith & Wollensky](https://maps.app.goo.gl/pWfgdx2UPRySXg678)、和家人朋友吃飯、逛文博會、用朋友送的 Line 禮物吃吃喝喝和自己看了兩場演出，透過 PTT Drama-Ticket 版買到的 Kodaline 告別演唱會和 Official髭男dism 小巨蛋演場會，感恩 Drama-Ticket 版，十年前和 dm4 因為在 Drama-Ticket 版賣 Hello Nico 2026/12/25 聖誕節演出票認識的，沒想到十年後還可以在票版買到想看的演出票券，票版不死！
 
-十二月也吃了 [頁小館](https://maps.app.goo.gl/jwoLvZqyaFxETcVZ9)，是每次去都會寫小卡片給老闆的熱情腦粉，老闆讓我感受到很開心收到卡片所以會繼續寫（腦補）；此外自己吃了 [大腹人家](https://maps.app.goo.gl/oXPTRWKsShN41HJUA)，久違看到老闆吃了新品茶布丁，去了 hh 的結婚登記日，認識了聽很久的淺堤的鼓手堂軒，去了秩儀的婚禮看到很多三義女生，和樂隊同學在家裡聊天，家裡換了和 Dora 一樣的飛利浦 ALPHA 電子鎖，因為修好地板把客廳的格局改成可以一早看到大面藍天窗景，有了一塊窗邊的活動空間很 chill，整體是與人連結又提升生活品質的裡外充實年末。
+十二月也吃了 頁小館](https://maps.app.goo.gl/jwoLvZqyaFxETcVZ9)，是每次去都會寫小卡片給老闆的熱情腦粉，老闆讓我感受到很開心收到卡片所以會繼續寫（腦補）；此外自己吃了[大腹人家](https://maps.app.goo.gl/oXPTRWKsShN41HJUA)，久違看到老闆吃了新品茶布丁，去了 hh 的結婚登記日，認識了聽很久的淺堤的鼓手堂軒，去了秩儀的婚禮看到很多三義女生，和樂隊同學在家裡聊天，家裡換了和 Dora 一樣的飛利浦 ALPHA 電子鎖，因為修好地板把客廳的格局改成可以一早看到大面藍天窗景，有了一塊窗邊的活動空間很 chill，整體是與人連結又提升生活品質的裡外充實年末。
 
 五六月出國兩趟累積的回憶複利可以回味很久。
 
 ## 五月東京行最喜歡的三件事：
 
-1. 為了寶可夢燈光秀去吃的 [個室和食 東山 新宿本店](https://maps.app.goo.gl/nqpkhKg6pbPBeKFR9)，29 樓景超好，坐在要脫鞋子的榻榻米包廂，環境食物服務都很棒，超多汁玉子燒只要 ¥830，P.S. 非常感謝貓貓分享寶可夢燈光秀資訊！
-2. 造訪吉祥寺的 [三鷹之森吉卜力美術館](https://maps.app.goo.gl/EqzqhSrSqEZcfeSP6)，第一次去吉祥寺，散步去美術館的路上很多樹很悠閒，美術館小巧精緻，明信片和紀念品很好買，頂樓的機器人現在是我的 line 大頭，結束之後去 [chai break](https://maps.app.goo.gl/DWRMU8HB4J8EkTu58) 午餐，食物很讚，重點是奶茶超級無敵好喝，愛奶茶的人必去！
+1. 為了寶可夢燈光秀去吃的[個室和食 東山 新宿本店](https://maps.app.goo.gl/nqpkhKg6pbPBeKFR9)，29 樓景超好，坐在要脫鞋子的榻榻米包廂，環境食物服務都很棒，超多汁玉子燒只要 ¥830，P.S. 非常感謝貓貓分享寶可夢燈光秀資訊！
+2. 造訪吉祥寺的[三鷹之森吉卜力美術館](https://maps.app.goo.gl/EqzqhSrSqEZcfeSP6)，第一次去吉祥寺，散步去美術館的路上很多樹很悠閒，美術館小巧精緻，明信片和紀念品很好買，頂樓的機器人現在是我的 line 大頭，結束之後去 [chai break](https://maps.app.goo.gl/DWRMU8HB4J8EkTu58) 午餐，食物很讚，重點是奶茶超級無敵好喝，愛奶茶的人必去！
 3. 跑東京皇居一圈，早上八點去 [ASICS 跑步驛站](https://maps.app.goo.gl/8NJvsRhZiP5kUFhn7) 寄物，沿途很多跑者，沿著皇居跑步滿有趣的，但風景沒有特別好，跑一圈大概一個小時，跑完去淺草吃 dm4 心心念念的文字燒，適逢Dora 說的三社祭，接著走去晴空塔，第一次去晴空塔覺得好好逛，在 [JUMP SHOP](https://maps.app.goo.gl/Wd7rRxmZHLb51E6K8) 買了全開的坂本日常海報，晚上再去澀谷逛街，一日行程相當讚！
 
 ## 六月北陸行最喜歡的三件事：
