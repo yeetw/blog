@@ -8,8 +8,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 {% include 2026review-cover.html %}
 
 今年好好活下來了。
-
-[讀了 113 本書](https://read.yeekuo.tw/?q=year%3A2026)，去了東京 8 天和日本北陸 6 天（石川縣和富山縣），看了 [25 部影視作品](https://drama.yeekuo.tw/?q=year%3A2026)，[跑了 1 場半馬](https://blog.yeekuo.tw/zero-to-half-marathon/)。
+[讀了 113 本書](https://read.yeekuo.tw/?q=year%3A2026)，去了東京 8 天和日本北陸 6 天（石川縣和富山縣），[看了 25 部影視作品](https://drama.yeekuo.tw/?q=year%3A2026)，[跑了 1 場半馬](https://blog.yeekuo.tw/zero-to-half-marathon/)。
 
 參加了 2 場登記結婚，3 場婚禮。
 參加朋友的喜事覺得很開心，感謝朋友們邀請我參加人生的大事，有種重回我和 dm4 結婚時決定和這個人未來一起生活過日子的幸福感。
