@@ -5,7 +5,7 @@ date: "2026-12-21"
 description: 今年買了 59 本書，體感讀不到 20 本，家裡還有近五十本從圖書館借的書。聊聊我怎麼一年讀一百本書，還有在台北和新北用超商借還書的經驗。
 ---
 
-[這幾年看的書](https://read.yeekuo.tw)多數都是從圖書館借的，我喜歡紙本書的手感和實體翻頁的動作，今年讀了 113 本但也[棄讀](https://read.yeekuo.tw/unfinished?q=year%3A2026)了 91 本（到底借了多少書 XD），請 Codex 統計記帳資料得出今年買了 59 本書，但買的書當中好像讀不到 20 本，有些新書甚至封膜還沒拆開；會買書大部分原因是因為剛出版，圖書館還沒上架想早點看到所以買的，結果很多都放到圖書館都上架了還沒看（好虧），同時間家裡會有近 50 本從圖書館借的書，經常被應還時間追著跑。看的書主要是日本和台灣的文學作品，也讀一些人文社會、各種紀實的書籍。
+[這幾年看的書](https://read.yeekuo.tw)多數都是從圖書館借的，我喜歡紙本書的手感和實體翻頁的動作，今年讀了 114 本但也[棄讀](https://read.yeekuo.tw/unfinished?q=year%3A2026)了 94 本（到底借了多少書 XD），請 Codex 統計記帳資料得出今年買了 59 本書，但買的書當中好像讀不到 20 本，有些新書甚至封膜還沒拆開；會買書大部分原因是因為剛出版，圖書館還沒上架想早點看到所以買的，結果很多都放到圖書館都上架了還沒看（好虧），同時間家裡會有近 50 本從圖書館借的書，經常被應還時間追著跑。看的書主要是日本和台灣的文學作品，也讀一些人文社會、各種紀實的書籍。
 
 ![從圖書館借的書](/assets/images/library-bookshelf.jpg)
 
@@ -13,8 +13,8 @@ description: 今年買了 59 本書，體感讀不到 20 本，家裡還有近�
 
 | 年份 | 閱讀本數 | 特別喜歡的書 | 特別喜歡・占比 |
 | :---: | :---: | :---: | :---: |
-| **總計** | [**642 本**](https://read.yeekuo.tw) | [**229 本**](https://read.yeekuo.tw/?q=star) | **36%** |
-| 2026 年 | [113 本](https://read.yeekuo.tw/?q=year%3A2026) | [68 本](https://read.yeekuo.tw/?q=year%3A2026%20star) | 60% |
+| **總計** | [**643 本**](https://read.yeekuo.tw) | [**230 本**](https://read.yeekuo.tw/?q=star) | **36%** |
+| 2026 年 | [114 本](https://read.yeekuo.tw/?q=year%3A2026) | [69 本](https://read.yeekuo.tw/?q=year%3A2026%20star) | 61% |
 | 2025 年 | [100 本](https://read.yeekuo.tw/?q=year%3A2025) | [42 本](https://read.yeekuo.tw/?q=year%3A2025%20star) | 42% |
 | 2024 年 | [106 本](https://read.yeekuo.tw/?q=year%3A2024) | [25 本](https://read.yeekuo.tw/?q=year%3A2024%20star) | 24% |
 | 2023 年 | [57 本](https://read.yeekuo.tw/?q=year%3A2023) | [12 本](https://read.yeekuo.tw/?q=year%3A2023%20star) | 21% |

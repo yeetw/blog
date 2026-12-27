@@ -9,7 +9,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 
 今年好好活下來了。
 
-[讀了 113 本書](https://read.yeekuo.tw/?q=year%3A2026)，去了東京 8 天和日本北陸 6 天（石川縣和富山縣），[看了 26 部影視作品](https://drama.yeekuo.tw/?q=year%3A2026)，[跑了 1 場半馬](https://blog.yeekuo.tw/zero-to-half-marathon/)。
+[讀完 114 本書](https://read.yeekuo.tw/?q=year%3A2026)，去了東京 8 天和日本北陸 6 天（石川縣和富山縣），[看了 26 部影視作品](https://drama.yeekuo.tw/?q=year%3A2026)，[跑了 1 場半馬](https://blog.yeekuo.tw/zero-to-half-marathon/)。
 
 參加了 2 場登記結婚，3 場婚禮。
 參加朋友的喜事覺得很開心，感謝朋友們邀請我參加人生的大事，有種重回我和 dm4 結婚時決定和這個人未來一起生活過日子的幸福感。
@@ -34,7 +34,7 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 2. 去了傳說中的立山黑部，看到了夏天前最後的雪牆，交通真的超級複雜超級需要做功課，在旅途中找到椅子坐下來放空的時刻很寧靜，感謝貓貓和 JoJo 事前做很多準備和旅途中的 carry。
 3. 造訪加賀山代温泉，生平第一次和朋友一起泡湯，山代温泉的 [古總湯](https://maps.app.goo.gl/87cA5RvTx56GVZqc6) 和 [總湯](https://maps.app.goo.gl/7cm5tXXqn1LypC9G6) 都非常棒，池子不大但很多池，水的温度很燙，最印象深刻的是和貓貓一起泡完之後互請温泉蛋和牛奶，放鬆身體坐著慢慢吃東西的時光很療癒。
 
-## [今年讀了 113 本書](https://read.yeekuo.tw)，最喜歡的十本書：
+## [今年讀了 114 本書](https://read.yeekuo.tw)，最喜歡的十本書：
 
 1. [劉揚銘《思考人生大哉問的早上醒來就要去買菜：尾道散漫日記》![](/assets/images/2026-review/0011043108.webp){: loading="lazy" width="421" height="539"}](https://www.books.com.tw/products/0011043108?sloc=main)
 2. [吉田修一《惡人》![](/assets/images/2026-review/0010845092.webp){: loading="lazy" width="428" height="552"}](https://www.books.com.tw/products/0010845092?sloc=main)
