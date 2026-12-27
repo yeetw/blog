@@ -18,6 +18,8 @@ description: 今年好好活下來了。記下 2026 年的旅行、讀書、跑�
 
 八月吃了[頁小館](https://maps.app.goo.gl/jwoLvZqyaFxETcVZ9)和 [Smith & Wollensky](https://maps.app.goo.gl/pWfgdx2UPRySXg678)、和家人朋友吃飯、逛文博會、用朋友送的 Line 禮物吃吃喝喝和自己看了兩場演出，透過 PTT Drama-Ticket 版買到的 Kodaline 告別演唱會和 Official髭男dism 小巨蛋演場會，感恩 Drama-Ticket 版，十年前和 dm4 因為在 Drama-Ticket 版賣 Hello Nico 2026/12/25 聖誕節演出票認識的，沒想到十年後還可以在票版買到想看的演出票券，票版不死！
 
+![Hello Nico《safe house》2016 年 12 月 25 日演出預售票購買紀錄](/assets/images/2026-review/hello-nico-2016.jpg)
+
 十二月也吃了 [頁小館](https://maps.app.goo.gl/jwoLvZqyaFxETcVZ9)，是每次去都會寫小卡片給老闆的熱情腦粉，老闆讓我感受到很開心收到卡片所以會繼續寫（腦補）；此外自己吃了[大腹人家](https://maps.app.goo.gl/oXPTRWKsShN41HJUA)，久違看到老闆吃了新品茶布丁，去了 hh 的結婚登記日，認識了聽很久的淺堤的鼓手堂軒，去了秩儀的婚禮看到很多三義女生，和樂隊同學在家裡聊天，家裡換了和 Dora 一樣的飛利浦 ALPHA 電子鎖，因為修好地板把客廳的格局改成可以一早看到大面藍天窗景，有了一塊窗邊的活動空間很 chill，整體是與人連結又提升生活品質的裡外充實年末。
 
 五六月出國兩趟累積的回憶複利可以回味很久。
